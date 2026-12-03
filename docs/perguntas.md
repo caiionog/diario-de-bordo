@@ -1,6 +1,6 @@
 # Perguntas por fase
 
-Estas são as perguntas orientadoras dissertativas do diário de bordo. Use-as como ideia para escrever em seu `blog/`, não é necessário responder palavra por palavra, o importante é dissertar livremente sobre o que cada pergunta evoca. Veja também [como escrever o meu diário](./como-escrever-o-meu-diario.md) para um método de transformar qualquer uma destas perguntas em uma resposta concreta.
+Estas são as perguntas orientadoras dissertativas do diário de bordo. Use-as como ideia para escrever em seu `blog/`, não é necessário responder palavra por palavra, o importante é dissertar livremente sobre o que cada pergunta evoca. Veja também [como escrever o meu diário](docs/como-escrever-o-meu-diario.md) para um método de transformar qualquer uma destas perguntas em uma resposta concreta.
 
 1. Descreva como está sendo o processo de organização da sua equipe até agora — papéis, expectativas, primeiras decisões.
 2. Que sensações ou pensamentos você tem tido em relação ao início desta disciplina e ao projeto que vocês vão desenvolver?

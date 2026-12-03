@@ -2,7 +2,7 @@
 
 O diário de bordo é um registro pessoal e dissertativo, escrito por cada estudante ao longo do semestre, sobre a própria experiência de cursar MDS decisões da equipe, dificuldades técnicas, aprendizados, mudanças de rumo. Cada estudante mantém o seu diário em um repositório público próprio.
 
-Cada aluno responde de forma livre com auxílio das [perguntas direcionadoras](./perguntas.md), seguindo o [método de escrita](./como-escrever.md) proposto para o blog: situação concreta, análise com evidências, conclusão e o que seria feito diferente.
+Cada aluno responde de forma livre com auxílio das [perguntas direcionadoras](docs/perguntas.md), seguindo o [método de escrita](docs/como-escrever-o-meu-diario.md) proposto para o blog: situação concreta, análise com evidências, conclusão e o que seria feito diferente.
 
 ## Objetivo
 

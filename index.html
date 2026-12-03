@@ -1,22 +1,39 @@
 <!DOCTYPE html>
-<html>
+<html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <title>Document</title>
-  <meta name="description" content="Description">
+  <title>Diário de Bordo — Caio Alves Nogueira (MDS)</title>
+  <meta name="description" content="Diário de bordo de Caio Alves Nogueira na disciplina de Métodos de Desenvolvimento de Software (UnB) — projeto AvaliaUnB">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <link rel="icon" href="img/logo.svg">
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/core.min.css">
   <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/docsify@5/dist/themes/addons/vue.min.css">
 </head>
 <body>
-  <div id="app"></div>
+  <div id="app">Carregando…</div>
   <script>
     window.$docsify = {
-      name: '',
-      repo: ''
+      name: 'Diário de Bordo — Caio',
+      repo: 'https://github.com/caiionog/diario-de-bordo',
+      loadSidebar: true,
+      coverpage: true,
+      onlyCover: false,
+      auto2top: true,
+      subMaxLevel: 2,
+      // usa sempre o _sidebar.md da raiz, inclusive nas páginas dentro de docs/ e blog/
+      alias: {
+        '/.*/_sidebar.md': '/_sidebar.md'
+      },
+      search: {
+        placeholder: 'Buscar',
+        noData: 'Nenhum resultado'
+      }
     }
   </script>
-  <!-- Docsify resource -->
+  <!-- Docsify -->
   <script src="//cdn.jsdelivr.net/npm/docsify@5"></script>
+  <!-- Esconde o front matter (bloco entre ---) das entradas do blog -->
+  <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/front-matter.min.js"></script>
+  <script src="//cdn.jsdelivr.net/npm/docsify@5/dist/plugins/search.min.js"></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # GitHub Pages
 
-Este repositório tem como propósito relatar a experiência de ensino e desenvolvimento de sistemas na matéria de MDS. Chamamos esse relato de **diário de bordo**, que deve ser escrito individualmente. Todos os relatos contidos nesse diário devem estar relacionados com a matéria de alguma forma (direta ou indiretamente). Para mais informações sobre como usar o diário, acesse [Como usar este diário](./como-usar.md).
+Este repositório tem como propósito relatar a experiência de ensino e desenvolvimento de sistemas na matéria de MDS. Chamamos esse relato de **diário de bordo**, que deve ser escrito individualmente. Todos os relatos contidos nesse diário devem estar relacionados com a matéria de alguma forma (direta ou indiretamente). Para mais informações sobre como usar o diário, acesse [Como usar este diário](docs/como-usar.md).
 
 Esta página descreve as etapas que você deve seguir para subir seu próprio diário de bordo. Recomendamos duas opções: **Docsify** e **MkDocs**. Nenhuma das duas é obrigatória, use a que fizer mais sentido para você.
 
