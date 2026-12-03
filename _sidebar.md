@@ -5,6 +5,8 @@
 - [GitHub Pages no projeto da disciplina](docs/github-pages.md)
 - Minhas entradas
   - [Formação de equipe](blog/2026-09-23-Formacao-de-equipe.md)
+  - [Preparação para a R2](blog/2026-10-27-Preparacao-para-R2.md)
+  - [Entrega da R2](blog/2026-12-02-Entrega-da-R2.md)
 
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por

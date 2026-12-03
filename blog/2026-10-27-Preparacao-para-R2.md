@@ -1,5 +1,5 @@
 ---
-title: "Formação de equipe - 23/09/2026"
+title: "Preparação para a R2 - 27/10/2026"
 authors: Caio Alves Nogueira
 tags: [preparacao-para-R2]
 date: 2026-10-27
